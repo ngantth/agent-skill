@@ -1,0 +1,4 @@
+interface:
+  display_name: "PM Client Status"
+  short_description: "Báo cáo tiến độ khách song ngữ, risk, SLA, gói Go/No-go"
+  default_prompt: "Soạn báo cáo tiến độ cho khách từ trạng thái artifact: bản VN nội bộ và bản JP kính ngữ, kèm blocker và câu hỏi quá SLA. Chỉ soạn nháp."
