@@ -1,0 +1,4 @@
+interface:
+  display_name: "QA Post-Release Verify"
+  short_description: "Kiểm tra an toàn sau deploy trên PROD, chỉ đọc, và soạn tiêu chí rollback nháp"
+  default_prompt: "Lập checklist smoke chỉ đọc cho release/hotfix này trên PROD (sau khi tôi chỉ rõ feature và site), xác nhận bản đã deploy, theo dõi tín hiệu theo mốc, soạn tiêu chí rollback và tin báo động ở dạng nháp, không kết luận Go/No-go."
