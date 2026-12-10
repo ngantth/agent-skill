@@ -1,0 +1,4 @@
+interface:
+  display_name: "QA Execute"
+  short_description: "Chạy test theo checklist/test case, gặp vấn đề báo leader ngay"
+  default_prompt: "Chạy lần lượt các test case/checklist được cung cấp, ghi kết quả có evidence, và soạn báo cáo cho leader ngay khi phát hiện vấn đề, không dồn đến cuối run."
