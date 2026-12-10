@@ -1,0 +1,4 @@
+interface:
+  display_name: "QA Test Data"
+  short_description: "Thiết kế dataset, dữ liệu tiếng Nhật/Unicode và kế hoạch seed, dọn dẹp trên STG"
+  default_prompt: "Lập catalog test data cho các test case này, gồm giá trị biên, dữ liệu tiếng Nhật và Unicode, dữ liệu thời gian, kế hoạch seed và dọn dẹp trên STG."

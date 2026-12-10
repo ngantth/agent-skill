@@ -1,0 +1,4 @@
+interface:
+  display_name: "QA Permission Matrix"
+  short_description: "Lập ma trận phân quyền và test case authorization chéo tenant, leo thang quyền"
+  default_prompt: "Lập ma trận phân quyền role × phạm vi dữ liệu × hành động từ spec này, đánh dấu ô cần xác nhận và sinh test case authorization cho UI và API."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "QA Exploratory Testing"
+  short_description: "Lập charter, chạy session exploratory và phân loại phát hiện"
+  default_prompt: "Lập charter exploratory cho feature này, chọn heuristic phù hợp, ghi session notes và phân loại phát hiện thành bug draft, câu hỏi cần xác nhận hoặc test case mới."

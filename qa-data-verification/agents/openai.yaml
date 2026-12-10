@@ -1,0 +1,4 @@
+interface:
+  display_name: "QA Data Verification"
+  short_description: "Đối soát số liệu hiển thị với nguồn độc lập và phân tích chênh lệch"
+  default_prompt: "Lập bảng định nghĩa metric và đối soát các số liệu này với nguồn độc lập, ghi độ lệch và phân loại nguyên nhân trước khi báo bug."
